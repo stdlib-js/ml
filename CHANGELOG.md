@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-20)
+## Unreleased (2026-12-29)
 
 <section class="features">
 
@@ -57,6 +57,7 @@
 
 <details>
 
+-   [`0fa38bf`](https://github.com/stdlib-js/stdlib/commit/0fa38bf0dc2cb146ec637e02b9e4dc511d2041c5) - **refactor:** use `constants/float64/nan` in `ml/strided/dkmeans-distance` [(#17861)](https://github.com/stdlib-js/stdlib/pull/17861) _(by Devansh jain)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
 -   [`ec5c016`](https://github.com/stdlib-js/stdlib/commit/ec5c01675c318edf76f655dad057aceed7efacc0) - **chore:** clean-up [(#15680)](https://github.com/stdlib-js/stdlib/pull/15680) _(by Philipp Burckhardt)_
@@ -117,9 +118,10 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Devansh jain
 -   Nakul Krishnakumar
 -   Philipp Burckhardt
 -   anee3
